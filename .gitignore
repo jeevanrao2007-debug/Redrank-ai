@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Large official challenge assets should not be committed
+# Keep the official dataset in the local data/ directory before running.
+data/candidates.jsonl
+data/**/candidates.jsonl
